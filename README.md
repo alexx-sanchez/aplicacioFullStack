@@ -5,6 +5,7 @@ Aplicació web per explorar els equips de la temporada 2026 de Fórmula 1. Perme
 ---
 > ⚠️ **IMPORTANT**  
 > CODI BASAT EN EL PROJECTE 2 DE MAURICIO HUAMANÍ I ALEX SÁNCHEZ
+> Llegir el pas 4 abans de iniciar el projecte
 ---
 ## 1️⃣ Arquitectura del projecte
 
