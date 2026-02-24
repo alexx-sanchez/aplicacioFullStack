@@ -33,8 +33,8 @@
 
       <select v-model="form.rol" required>
         <option disabled value="">Selecciona un rol</option>
-        <option value="user">Vecino</option>
-        <option value="admin">Admin</option>
+        <option value="user">Fan</option>
+        <option value="admin">Nou Fan</option>
       </select>
 
       <button type="submit">Registrarse</button>

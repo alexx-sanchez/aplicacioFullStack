@@ -74,7 +74,7 @@ npm install
 
 - Una vegada fet, has de executar la següent comanda per instalar node modules
 ```
-npm run install--all
+npm run install-all
 ```
 
 - Per ultim:
