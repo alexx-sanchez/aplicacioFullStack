@@ -21,10 +21,12 @@ const routes = [
     path: "/equips/:id", name: "EquipDetall", component: EquipDetall
   },
   {
-    path: "/crearEquip", name: "CrearEquip", component: CrearEquip
+    path: "/crearEquip", name: "CrearEquip", component: CrearEquip,
+    meta: { requiresAuth: true }
   },
   {
-    path: "/equips/editar/:id", name: "EditarEquip", component: EditarEquip
+    path: "/equips/editar/:id", name: "EditarEquip", component: EditarEquip,
+    meta: { requiresAuth: true }
   },
   // Página para accesos prohibidos
   { path: "/forbidden", name: "Forbidden", component: Forbidden },
